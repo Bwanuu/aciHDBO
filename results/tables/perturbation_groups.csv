@@ -1,0 +1,15 @@
+﻿part,method,n_parameters,runs,Recovered mean,Recovered sd,Recovered pct,Precise but biased mean,Precise but biased sd,Precise but biased pct,Broad mean,Broad sd,Broad pct,Multimodal mean,Multimodal sd,Multimodal pct
+A: before (Mass Action Model),REMBO-5,68,5,3.6,1.51658,5.29412,27.6,11.0815,40.5882,21.4,5.72713,31.4706,15.4,10.8305,22.6471
+A: before (Mass Action Model),REMBO-10,68,5,1.6,1.14018,2.35294,33,10.9316,48.5294,14.2,4.14729,20.8824,19.2,10.0598,28.2353
+A: before (Mass Action Model),HeSBO-5,68,5,3.2,3.63318,4.70588,27,24.0104,39.7059,24,15.906,35.2941,13.8,12.4177,20.2941
+A: before (Mass Action Model),HeSBO-10,68,5,5.6,3.04959,8.23529,8.8,5.21536,12.9412,28.6,8.47349,42.0588,25,9.66954,36.7647
+A: before (Mass Action Model),ALEBO-5,68,5,23,3.16228,33.8235,38.4,5.98331,56.4706,3,2.73861,4.41176,3.6,8.04984,5.29412
+A: before (Mass Action Model),ALEBO-10,68,5,22.6,4.39318,33.2353,43.2,4.20714,63.5294,0.6,1.34164,0.882353,1.6,1.81659,2.35294
+A: before (Mass Action Model),TuRBO,68,5,0.8,0.83666,1.17647,67.2,0.83666,98.8235,0,0,0,0,0,0
+B: after (Mass Action Model with perturbation),REMBO-5,68,5,2.2,1.48324,3.23529,23.2,14.5499,34.1176,11,4.84768,16.1765,31.6,11.5239,46.4706
+B: after (Mass Action Model with perturbation),REMBO-10,68,5,2.2,1.64317,3.23529,10.2,2.86356,15,12,5.74456,17.6471,43.6,7.12741,64.1176
+B: after (Mass Action Model with perturbation),HeSBO-5,68,5,4.8,5.21536,7.05882,25,19.0919,36.7647,16.6,16.0094,24.4118,21.6,6.69328,31.7647
+B: after (Mass Action Model with perturbation),HeSBO-10,68,5,12.6,4.39318,18.5294,14,3.39116,20.5882,19.4,19.0473,28.5294,22,17.3925,32.3529
+B: after (Mass Action Model with perturbation),ALEBO-5,68,5,26.8,1.92354,39.4118,39.2,2.58844,57.6471,1.8,2.16795,2.64706,0.2,0.447214,0.294118
+B: after (Mass Action Model with perturbation),ALEBO-10,68,5,20.8,8.04363,30.5882,42,9.59166,61.7647,4.2,6.57267,6.17647,1,2.23607,1.47059
+B: after (Mass Action Model with perturbation),TuRBO,68,5,1.2,1.78885,1.76471,66.8,1.78885,98.2353,0,0,0,0,0,0

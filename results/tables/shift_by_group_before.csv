@@ -1,0 +1,29 @@
+﻿group_in,method,group,pairs,n_parameters_mean,n_parameters_sd,right_mean,right_sd,right_within_mean,right_pct,none_mean,none_sd,none_within_mean,none_pct,wrong_mean,wrong_sd,wrong_within_mean,wrong_pct
+Mass Action Model,REMBO-5,Recovered,5,3.6,1.51658,1.8,2.48998,0,50,0.6,0.894427,0,16.6667,1.2,0.83666,0,33.3333
+Mass Action Model,REMBO-5,Precise but biased,5,27.6,11.0815,12,7.44983,0.2,43.4783,6.6,2.30217,0,23.913,9,3.60555,1.2,32.6087
+Mass Action Model,REMBO-5,Broad,5,21.4,5.72713,11.6,4.39318,0.2,54.2056,2.6,1.81659,0,12.1495,7.2,1.48324,0.4,33.6449
+Mass Action Model,REMBO-5,Multimodal,5,15.4,10.8305,7.2,5.76194,0.2,46.7532,2.2,2.68328,0,14.2857,6,2.73861,0.6,38.961
+Mass Action Model,REMBO-10,Recovered,5,1.6,1.14018,0.4,0.547723,0,25,1,1,0,62.5,0.2,0.447214,0,12.5
+Mass Action Model,REMBO-10,Precise but biased,5,33,10.9316,14.8,7.25948,0.2,44.8485,9,3.937,0,27.2727,9.2,2.77489,0.6,27.8788
+Mass Action Model,REMBO-10,Broad,5,14.2,4.14729,7.8,3.56371,0.2,54.9296,3,2.73861,0,21.1268,3.4,1.67332,0.2,23.9437
+Mass Action Model,REMBO-10,Multimodal,5,19.2,10.0598,10,5.70088,0,52.0833,3,2,0,15.625,6.2,3.70135,0,32.2917
+Mass Action Model,HeSBO-5,Recovered,5,3.2,3.63318,2.4,2.60768,0.6,75,0,0,0,0,0.8,1.09545,0,25
+Mass Action Model,HeSBO-5,Precise but biased,5,27,24.0104,13.6,11.7601,1.6,50.3704,2.6,2.40832,1,9.62963,10.8,13.1795,1,40
+Mass Action Model,HeSBO-5,Broad,5,24,15.906,12.2,8.98332,0.6,50.8333,3,4.12311,0.6,12.5,8.8,5.01996,1,36.6667
+Mass Action Model,HeSBO-5,Multimodal,5,13.8,12.4177,6.2,5.11859,1,44.9275,0.8,1.30384,0.4,5.7971,6.8,7.72658,0,49.2754
+Mass Action Model,HeSBO-10,Recovered,5,5.6,3.04959,4,2.23607,1.4,71.4286,0.2,0.447214,0,3.57143,1.4,1.14018,0,25
+Mass Action Model,HeSBO-10,Precise but biased,5,8.8,5.21536,3.6,2.40832,0.4,40.9091,1,1,0.4,11.3636,4.2,2.86356,1.4,47.7273
+Mass Action Model,HeSBO-10,Broad,5,28.6,8.47349,13.4,6.1887,1.2,46.8531,4.6,3.20936,1.2,16.0839,10.6,4.03733,1.6,37.0629
+Mass Action Model,HeSBO-10,Multimodal,5,25,9.66954,13.2,5.71839,2.2,52.8,3,1.87083,0,12,8.8,4.71169,0.8,35.2
+Mass Action Model,ALEBO-5,Recovered,5,23,3.16228,11.2,2.68328,3,48.6957,4,2.54951,0.2,17.3913,7.8,1.64317,0.2,33.913
+Mass Action Model,ALEBO-5,Precise but biased,5,38.4,5.98331,15.4,4.03733,1.8,40.1042,6,3.67423,0.8,15.625,17,5.61249,3.8,44.2708
+Mass Action Model,ALEBO-5,Broad,5,3,2.73861,1.6,1.51658,0.2,53.3333,1,1.22474,0.4,33.3333,0.4,0.547723,0.2,13.3333
+Mass Action Model,ALEBO-5,Multimodal,5,3.6,8.04984,2.2,4.91935,0.6,61.1111,0.2,0.447214,0,5.55556,1.2,2.68328,0.2,33.3333
+Mass Action Model,ALEBO-10,Recovered,5,22.6,4.39318,12,3.67423,3.2,53.0973,4.6,2.07364,0.2,20.354,6,2,0.4,26.5487
+Mass Action Model,ALEBO-10,Precise but biased,5,43.2,4.20714,18.4,3.04959,2.2,42.5926,10,2.23607,2.8,23.1481,14.8,2.77489,2.8,34.2593
+Mass Action Model,ALEBO-10,Broad,5,0.6,1.34164,0.6,1.34164,0,100,0,0,0,0,0,0,0,0
+Mass Action Model,ALEBO-10,Multimodal,5,1.6,1.81659,0.6,0.894427,0,37.5,0.6,0.894427,0.2,37.5,0.4,0.547723,0,25
+Mass Action Model,TuRBO,Recovered,5,0.8,0.83666,0.4,0.547723,0,50,0,0,0,0,0.4,0.547723,0,50
+Mass Action Model,TuRBO,Precise but biased,5,67.2,0.83666,32.6,5.68331,3.4,48.5119,4.2,2.77489,0.4,6.25,30.4,4.9295,2.2,45.2381
+Mass Action Model,TuRBO,Broad,5,0,0,0,0,0,,0,0,0,,0,0,0,
+Mass Action Model,TuRBO,Multimodal,5,0,0,0,0,0,,0,0,0,,0,0,0,

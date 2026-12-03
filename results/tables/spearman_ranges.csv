@@ -1,0 +1,4 @@
+﻿model,rho_min,rho_max,chance_mean,excess_min,excess_max,excess_min_method,excess_max_method
+Mass Action Model,0.987378,0.995475,0.992728,-0.0053842,0.00277422,REMBO-5,ALEBO-10
+Michaelis–Menten Model,0.801151,0.937835,0.903365,-0.101696,0.034638,REMBO-10,ALEBO-10
+All models,0.801151,0.995475,0.948046,-0.101696,0.034638,REMBO-10,ALEBO-10

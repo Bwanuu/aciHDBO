@@ -1,0 +1,4 @@
+﻿models,Recovered average,Recovered lowest,Recovered highest,Recovered lowest method,Recovered highest method,Poorly constrained average,Poorly constrained lowest,Poorly constrained highest,Poorly constrained lowest method,Poorly constrained highest method,Precise but biased average,Precise but biased lowest,Precise but biased highest,Precise but biased lowest method,Precise but biased highest method
+Mass Action Model,13,1.9802,35.2475,TuRBO,ALEBO-5,36,0,80.5941,TuRBO,HeSBO-10,51,12.6733,98.0198,HeSBO-10,TuRBO
+Michaelis–Menten Model,12,0.594059,22.1782,REMBO-10,ALEBO-5,25,0,68.1188,TuRBO,REMBO-10,63,31.2871,96.2376,REMBO-10,TuRBO
+all models,12,0.594059,35.2475,REMBO-10,ALEBO-5,31,0,80.5941,TuRBO,HeSBO-10,57,12.6733,98.0198,HeSBO-10,TuRBO

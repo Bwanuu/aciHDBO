@@ -1,0 +1,15 @@
+﻿model,method,runs,recovered_mean,recovered_sd,biased_mean,biased_sd,broad_mean,broad_sd,multimodal_mean,multimodal_sd
+Mass Action Model,REMBO-5,5,5.8,1.64317,41.2,18.6065,31.6,8.96103,22.4,16.0094
+Mass Action Model,REMBO-10,5,2.6,1.51658,49.6,16.334,21,4.84768,27.8,16.6643
+Mass Action Model,HeSBO-5,5,4.6,4.3359,39.6,35.5781,34.8,23.7424,22,21.4942
+Mass Action Model,HeSBO-10,5,6.8,3.19374,12.8,5.54076,42.2,10.01,39.2,11.3666
+Mass Action Model,ALEBO-5,5,35.6,6.14817,56,7.34847,4.2,4.20714,5.2,11.6276
+Mass Action Model,ALEBO-10,5,34.2,5.4037,63.4,6.22896,0.8,1.30384,2.6,2.96648
+Mass Action Model,TuRBO,5,2,1.87083,99,1.87083,0,0,0,0
+Michaelis–Menten Model,REMBO-5,5,7.2,3.63318,53.4,14.5362,21,9.82344,19.4,17.0235
+Michaelis–Menten Model,REMBO-10,5,0.6,0.547723,31.6,20.0449,19.4,4.15933,49.4,19.0342
+Michaelis–Menten Model,HeSBO-5,5,19.4,10.2859,62,29.1548,11,16.7929,8.6,11.7813
+Michaelis–Menten Model,HeSBO-10,5,18.6,6.42651,39.6,6.94982,16,5.52268,26.8,12.8335
+Michaelis–Menten Model,ALEBO-5,5,22.4,11.8448,73.2,10.3053,0,0,5.4,11.5239
+Michaelis–Menten Model,ALEBO-10,5,9.8,2.16795,90.2,4.20714,0,0,1,2.23607
+Michaelis–Menten Model,TuRBO,5,3.8,2.68328,97.2,2.68328,0,0,0,0

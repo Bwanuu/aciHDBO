@@ -1,0 +1,22 @@
+﻿model,method,runs,sets_per_run,sets_total,chi2_threshold,rmse_threshold,chi2_ok_mean,chi2_ok_sd,chi2_ok_total,rmse_ok_mean,rmse_ok_sd,rmse_ok_total
+Mass Action Model,REMBO-5,5,50,250,14.0671,1.94561,50,0,250,50,0,250
+Mass Action Model,REMBO-10,5,50,250,5.99146,1.94561,0.4,0.547723,2,50,0,250
+Mass Action Model,HeSBO-5,5,50,250,14.0671,1.94561,50,0,250,50,0,250
+Mass Action Model,HeSBO-10,5,50,250,5.99146,1.94561,50,0,250,50,0,250
+Mass Action Model,ALEBO-5,5,50,250,14.0671,1.94561,50,0,250,50,0,250
+Mass Action Model,ALEBO-10,5,50,250,5.99146,1.94561,50,0,250,50,0,250
+Mass Action Model,TuRBO,5,50,250,,1.94561,,,,50,0,250
+Mass Action Model with perturbation,REMBO-5,5,50,250,14.0671,2.72446,45.2,10.7331,226,49.8,0.447214,249
+Mass Action Model with perturbation,REMBO-10,5,50,250,5.99146,2.72446,2.6,4.77493,13,31.2,16.9322,156
+Mass Action Model with perturbation,HeSBO-5,5,50,250,14.0671,2.72446,40,22.3607,200,50,0,250
+Mass Action Model with perturbation,HeSBO-10,5,50,250,5.99146,2.72446,50,0,250,50,0,250
+Mass Action Model with perturbation,ALEBO-5,5,50,250,14.0671,2.72446,50,0,250,50,0,250
+Mass Action Model with perturbation,ALEBO-10,5,50,250,5.99146,2.72446,50,0,250,50,0,250
+Mass Action Model with perturbation,TuRBO,5,50,250,,2.72446,,,,50,0,250
+Michaelis–Menten Model,REMBO-5,5,50,250,14.0671,3.22037,50,0,250,50,0,250
+Michaelis–Menten Model,REMBO-10,5,50,250,5.99146,3.22037,8,7.31437,40,26,17.2192,130
+Michaelis–Menten Model,HeSBO-5,5,50,250,14.0671,3.22037,50,0,250,50,0,250
+Michaelis–Menten Model,HeSBO-10,5,50,250,5.99146,3.22037,50,0,250,50,0,250
+Michaelis–Menten Model,ALEBO-5,5,50,250,14.0671,3.22037,50,0,250,50,0,250
+Michaelis–Menten Model,ALEBO-10,5,50,250,5.99146,3.22037,50,0,250,50,0,250
+Michaelis–Menten Model,TuRBO,5,50,250,,3.22037,,,,50,0,250
