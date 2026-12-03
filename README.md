@@ -2,26 +2,9 @@
 Evaluating high-dimensional Bayesian optimization for parameterization of large-scale photosynthesis models
 
 
-The repository compares four high-dimensional Bayesian optimization (HDBO) approaches for estimating
-the kinetic parameters of photosynthesis models from A/Ci curves:
+We evaluated high-dimensional Bayesian optimization approaches for estimating
+the kinetic parameters of photosynthesis models from A/Ci curves using two large-scale photosynthesis models:
 
-| Method   | Variant in the paper                                  |
-|----------|-------------------------------------------------------|
-| REMBO    | random linear embedding, d = 5 and d = 10  |
-| HeSBO    | hashing embedding, d = 5 and d = 10   |
-| ALEBO    | adaptive linear embedding, d = 5 and d = 10  |
-| TuRBO    | TuRBO-1 trust region with log expected improvement (TuRBO)    |
-
-These approaches are applied to three estimation problems:
-
-| Model                                | Estimated parameters                                                         |
-|--------------------------------------|------------------------------------------------------------------------------|
-| Mass Action Model                    | 101 rate constants                                                           |
-| Mass Action Model with perturbation  | the 68 rate constants of the CBC, RES, SUC, all increased by 50 %; all other parameters fixed|
-| Michaelis–Menten Model      | 101 Michaelis constants(km)|
-
-Both models are published models from other authors; they are used here as benchmark problems. Please cite the
-original papers when you use them:
 
 - Mass Action Model: Schwahn et al. (2016). Observability of plant metabolic networks is reflected in the
   correlation of metabolic profiles. *Plant Physiology*. https://doi.org/10.1104/pp.16.00900
@@ -48,7 +31,7 @@ The workflow is: `models/` → `benchmark/run_benchmark.py` → `data/` → `ana
 
 ## Reproducing the results
 
-### 1. Figures and tables from the published runs (minutes)
+### 1. Figures and tables 
 
 1. Download the runs from Zenodo (<Zenodo DOI>) into `data/`. See `data/README.md` for the layout.
 2. Run:
@@ -61,7 +44,7 @@ The workflow is: `models/` → `benchmark/run_benchmark.py` → `data/` → `ana
 
 The tables are written to `results/tables/` and the figures to `results/figures/`. See `analysis/README.md`.
 
-### 2. Rerunning the optimizations (days to weeks)
+### 2. Rerunning the optimizations 
 
 ```
 cd benchmark
@@ -83,7 +66,7 @@ python run_benchmark.py --jobs 4 --threads 2                                   #
   the two Mass Action models can be rerun (`--models MA MA_Pert`).
 - **Platform:** the runs were made on Linux.
 
-## Benchmark settings
+## Settings
 
 These settings are identical for every method and model.
 
