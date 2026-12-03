@@ -1,4 +1,4 @@
-# hdbo-aci-benchmark
+# aciHDBO
 Evaluating high-dimensional Bayesian optimization for parameterization of large-scale photosynthesis models
 
 
