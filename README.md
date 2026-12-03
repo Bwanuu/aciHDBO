@@ -18,7 +18,7 @@ These approaches are applied to three estimation problems:
 |--------------------------------------|------------------------------------------------------------------------------|
 | Mass Action Model                    | 101 rate constants                                                           |
 | Mass Action Model with perturbation  | the 68 rate constants of the CBC, RES, SUC, all increased by 50 %; all other parameters fixed|
-| Michaelis–Menten Model (C3-CN)       | 101 Michaelis constants(km)|
+| Michaelis–Menten Model      | 101 Michaelis constants(km)|
 
 Both models are published models from other authors; they are used here as benchmark problems. Please cite the
 original papers when you use them:
