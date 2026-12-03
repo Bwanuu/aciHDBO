@@ -19,7 +19,7 @@ CO2 levels, so every estimate can be compared with the truth.
 ├── models/
 │   ├── mass_action/         dataset.xlsx: the Mass Action Model
 │   └── michaelis_menten/    C3_CN_*.m: the Michaelis–Menten Model (MATLAB)
-├── benchmark/               the optimizers, run_benchmark.py (starts the runs) and one README per method
+├── framework/               the optimizers, run_framework.py (starts the runs) and one README per method
 ├── analysis/                reads the runs and makes every figure and table of the paper
 ├── data/                    the runs (not in git; download from Zenodo, see data/README.md)
 └── results/
@@ -27,19 +27,19 @@ CO2 levels, so every estimate can be compared with the truth.
     └── figures/             every figure (PDF and PNG)
 ```
 
-The workflow is: `models/` → `benchmark/run_benchmark.py` → `data/` → `analysis/run_analysis.py` → `results/`.
+The workflow is: `models/` → `framework/run_framework.py` → `data/` → `analysis/run_analysis.py` → `results/`.
 
 ## Results
 
 ### 1. Optimizations 
 
 ```
-cd benchmark
+cd framework
 pip install -r requirements.txt
-python run_benchmark.py --dry-run                                              # list the 105 runs of the paper
-python run_benchmark.py --quick --models MA --methods rembo --d 5 --seeds 123  # 20-evaluation test (test_runs/)
-python run_benchmark.py --models MA --methods rembo --d 5 --seeds 123          # one run of the paper
-python run_benchmark.py --jobs 4 --threads 2                                   # all runs, 4 at a time
+python run_framework.py --dry-run                                              # list the 105 runs of the paper
+python run_framework.py --quick --models MA --methods rembo --d 5 --seeds 123  # 20-evaluation test (test_runs/)
+python run_framework.py --models MA --methods rembo --d 5 --seeds 123          # one run of the paper
+python run_framework.py --jobs 4 --threads 2                                   # all runs, 4 at a time
 ```
 
 - **Interrupting:** every run saves its workspace every 20 evaluations and when stopped with Ctrl+C. Running the
@@ -70,13 +70,13 @@ The tables are written to `results/tables/` and the figures to `results/figures/
 
 These settings are identical for every method and model.
 
-All settings are set in `benchmark/run_benchmark.py`.
+All settings are set in `framework/run_framework.py`.
 
 ## Requirements
 
 Python 3.10 or newer (tested with 3.11), with separate requirements for the two steps:
 
-- `benchmark/requirements.txt`: PyTorch, GPyTorch, BoTorch, NumPy, SciPy, pandas, openpyxl. The Michaelis–Menten
+- `framework/requirements.txt`: PyTorch, GPyTorch, BoTorch, NumPy, SciPy, pandas, openpyxl. The Michaelis–Menten
   Model also needs MATLAB R2023b and the MATLAB Engine for Python.
 - `analysis/requirements.txt`: NumPy, pandas, SciPy, Matplotlib.
 
