@@ -1,0 +1,13 @@
+# Optimizer runs (benchmark/run_benchmark.py). Python 3.10 or newer; tested with Python 3.11.
+# BoTorch and GPyTorch must be these versions: the ALEBO port uses BoTorch 0.18 APIs.
+botorch==0.18.1
+gpytorch==1.15.2
+torch>=2.0             # tested with 2.14
+numpy>=1.24            # tested with 2.4
+scipy>=1.10            # tested with 1.17
+pandas>=2.0
+openpyxl>=3.1          # reads models/mass_action/dataset.xlsx
+
+# Michaelis-Menten Model (C3-CN) only: MATLAB R2023b and the MATLAB Engine for Python of the same release,
+# e.g. "pip install matlabengine==23.2.*" or installed from the MATLAB folder (not installed by this file).
+# The exact versions of every run are stored in its workspace: ws["environment"] (see README.md).
