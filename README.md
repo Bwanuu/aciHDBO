@@ -7,9 +7,9 @@ the kinetic parameters of photosynthesis models from A/Ci curves:
 
 | Method   | Variant in the paper                                  |
 |----------|-------------------------------------------------------|
-| REMBO    | random linear embedding, d = 5 and d = 10 (REMBO-5, REMBO-10) |
-| HeSBO    | hashing embedding, d = 5 and d = 10 (HeSBO-5, HeSBO-10)       |
-| ALEBO    | adaptive linear embedding, d = 5 and d = 10 (ALEBO-5, ALEBO-10) |
+| REMBO    | random linear embedding, d = 5 and d = 10  |
+| HeSBO    | hashing embedding, d = 5 and d = 10   |
+| ALEBO    | adaptive linear embedding, d = 5 and d = 10  |
 | TuRBO    | TuRBO-1 trust region with log expected improvement (TuRBO)    |
 
 These approaches are applied to three estimation problems:
@@ -17,8 +17,8 @@ These approaches are applied to three estimation problems:
 | Model                                | Estimated parameters                                                         |
 |--------------------------------------|------------------------------------------------------------------------------|
 | Mass Action Model                    | 101 rate constants                                                           |
-| Mass Action Model with perturbation  | the 68 rate constants of the Calvin-Benson cycle, photorespiration and sucrose synthesis, all increased by 50 %; all other parameters fixed at their true values |
-| Michaelis–Menten Model (C3-CN)       | Michaelis constants of the Calvin-Benson cycle, CBC transport, cytosolic sucrose, photorespiration and starch |
+| Mass Action Model with perturbation  | the 68 rate constants of the CBC, RES, SUC, all increased by 50 %; all other parameters fixed|
+| Michaelis–Menten Model (C3-CN)       | 101 Michaelis constants(km)|
 
 Both models are published models from other authors; they are used here as benchmark problems. Please cite the
 original papers when you use them:
@@ -86,18 +86,6 @@ python run_benchmark.py --jobs 4 --threads 2                                   #
 ## Benchmark settings
 
 These settings are identical for every method and model.
-
-| Setting                         | Value                                                                     |
-|---------------------------------|---------------------------------------------------------------------------|
-| Optimizer seeds (replicates)    | 123, 246, 368, 462, 568                                                   |
-| Initial design                  | 100 scrambled Sobol points                                                |
-| Budget                          | 1,000 evaluations after the initial design                                |
-| Search space                    | log10 k in a one-decade box per parameter, randomly shifted by up to 0.3 decades (problem seed 0); the true value stays at least 0.1 decades inside the box |
-| Objective                       | χ² = Σ ((A_target − A) / σ)², with σ = max(1, 0.1 \|A_target\|)          |
-| GP refit                        | hyperparameters re-optimized every 5 GP-based proposals                   |
-| GP training set                 | at most 1,100 points, of which the 200 lowest-χ² points are always kept   |
-| Acquisition optimization        | 10 restarts, 512 raw samples                                              |
-| Embedding dimension             | d = 5 and d = 10 (REMBO, HeSBO, ALEBO)                                    |
 
 All settings are set in `benchmark/run_benchmark.py`.
 
