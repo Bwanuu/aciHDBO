@@ -29,22 +29,9 @@ CO2 levels, so every estimate can be compared with the truth.
 
 The workflow is: `models/` → `benchmark/run_benchmark.py` → `data/` → `analysis/run_analysis.py` → `results/`.
 
-## Reproducing the results
+## Results
 
-### 1. Figures and tables 
-
-1. Download the runs from Zenodo (<Zenodo DOI>) into `data/`. See `data/README.md` for the layout.
-2. Run:
-
-   ```
-   cd analysis
-   pip install -r requirements.txt
-   python run_analysis.py
-   ```
-
-The tables are written to `results/tables/` and the figures to `results/figures/`. See `analysis/README.md`.
-
-### 2. Rerunning the optimizations 
+### 1. Optimizations 
 
 ```
 cd benchmark
@@ -65,6 +52,19 @@ python run_benchmark.py --jobs 4 --threads 2                                   #
 - **MATLAB:** the Michaelis–Menten Model needs MATLAB R2023b and the MATLAB Engine for Python. Without them, only
   the two Mass Action models can be rerun (`--models MA MA_Pert`).
 - **Platform:** the runs were made on Linux.
+
+
+### 2. Plotting Figures and tables 
+
+Run:
+
+   ```
+   cd analysis
+   pip install -r requirements.txt
+   python run_analysis.py
+   ```
+
+The tables are written to `results/tables/` and the figures to `results/figures/`. See `analysis/README.md`.
 
 ## Settings
 
